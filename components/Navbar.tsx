@@ -30,7 +30,7 @@ export default function Navbar() {
         solid ? 'bg-black/85 backdrop-blur-xl shadow-[0_1px_0_rgba(245,183,0,0.12)]' : ''
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 flex items-center justify-between h-20">
         <a href="#home" className="flex items-center gap-2" aria-label="Shanaka Karunarathna — Home">
           <span className="w-10 h-10 rounded-full border border-gold/60 flex items-center justify-center">
             <Play size={14} fill="#F5B700" stroke="none" />
@@ -58,8 +58,9 @@ export default function Navbar() {
         </a>
 
         <button
+          type="button"
           onClick={() => setOpen((o) => !o)}
-          className="lg:hidden w-9 h-9 flex flex-col items-center justify-center gap-1.5"
+          className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 rounded-full border border-white/10 bg-white/5"
           aria-label="Toggle menu"
           aria-expanded={open}
         >
@@ -87,7 +88,7 @@ export default function Navbar() {
             transition={{ duration: 0.4, ease: 'easeInOut' }}
             className="lg:hidden overflow-hidden bg-black/95 backdrop-blur border-t border-gold/10"
           >
-            <ul className="flex flex-col px-8 py-6 gap-5 text-gray-200 text-base">
+            <ul className="flex flex-col px-4 sm:px-8 py-6 gap-5 text-gray-200 text-base">
               {links.map((l) => (
                 <li key={l.href}>
                   <a href={l.href} onClick={() => setOpen(false)}>

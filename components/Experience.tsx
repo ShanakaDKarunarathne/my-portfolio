@@ -39,12 +39,12 @@ export default function Experience() {
           <h2 className="mt-4 text-3xl md:text-4xl font-bold">Experience</h2>
         </Reveal>
 
-        <div className="mt-16 relative pl-10">
+        <div className="mt-16 relative pl-6 sm:pl-10">
           <div className="tl-line absolute left-[7px] top-2 bottom-2 w-[2px]" />
 
           {experience.map((e, i) => (
-            <Reveal key={e.role + e.period} delay={i * 0.1} className={`relative ${i < experience.length - 1 ? 'pb-14' : ''}`}>
-              <span className="tl-dot absolute -left-10 top-1 w-4 h-4 rounded-full bg-gold" />
+            <Reveal key={e.role + e.period} delay={i * 0.1} className={`relative ${i < experience.length - 1 ? 'pb-10 sm:pb-14' : ''}`}>
+              <span className="tl-dot absolute -left-6 top-1 w-4 h-4 rounded-full bg-gold sm:-left-10" />
               <p className="text-xs text-gray-500 tracking-widest uppercase">{e.period}</p>
               <h3 className="mt-2 text-lg font-semibold">
                 {e.role} {e.type && <span className="text-gray-500 font-normal">— {e.type}</span>}

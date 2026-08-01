@@ -15,12 +15,12 @@ const infoCards = [
 export default function About() {
   return (
     <section id="about" className="relative py-28 md:py-36 bg-ink">
-      <div className="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
         <Reveal className="relative mx-auto w-full max-w-md">
           <div className="absolute -inset-4 border border-gold/25 rounded-[2rem] rotate-2" />
           <div className="relative rounded-[1.75rem] overflow-hidden aspect-[4/5] bg-gradient-to-br from-panel to-black glow-border">
             <Image
-              src="/profile.jpeg"
+              src="/pro1.jpeg"
               alt="Shanaka Karunarathna"
               fill
               priority
@@ -32,7 +32,7 @@ export default function About() {
           <motion.div
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute -left-8 top-10 glass rounded-2xl px-4 py-3 flex items-center gap-2 shadow-xl"
+            className="absolute left-3 top-3 sm:-left-8 sm:top-10 glass rounded-2xl px-4 py-3 flex items-center gap-2 shadow-xl"
           >
             <Film size={16} color="#F5B700" />
             <span className="text-xs text-gray-300">Editing Timeline</span>
@@ -40,7 +40,7 @@ export default function About() {
           <motion.div
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-            className="absolute -right-6 bottom-16 glass rounded-2xl px-4 py-3 flex items-center gap-2 shadow-xl"
+            className="absolute right-3 bottom-3 sm:-right-6 sm:bottom-16 glass rounded-2xl px-4 py-3 flex items-center gap-2 shadow-xl"
           >
             <span className="text-xs text-gray-300">🎬 Film Strip</span>
           </motion.div>
@@ -59,7 +59,7 @@ export default function About() {
             detail to produce memorable and meaningful video content.
           </p>
 
-          <div className="mt-8 grid grid-cols-2 gap-4">
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {infoCards.map((c) => (
               <div key={c.label} className="glass rounded-xl p-4">
                 <p className="text-xs text-gray-500 uppercase tracking-widest">{c.label}</p>

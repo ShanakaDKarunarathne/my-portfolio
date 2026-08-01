@@ -15,12 +15,25 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   background: var(--ink);
   color: #fff;
-  overflow-x: hidden;
+  overflow-x: clip;
+  min-width: 320px;
+}
+
+img,
+iframe,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+section {
+  width: 100%;
 }
 
 ::selection {
@@ -252,6 +265,29 @@ textarea::placeholder {
 @media (max-width: 900px) {
   #cursor-glow {
     display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .eyebrow {
+    letter-spacing: 0.25em;
+    font-size: 0.66rem;
+  }
+
+  .goldline {
+    width: 28px;
+  }
+
+  .filter-btn {
+    width: 100%;
+    max-width: 220px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .play-btn::before {
+    inset: -10px;
   }
 }
 

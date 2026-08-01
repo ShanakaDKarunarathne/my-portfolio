@@ -16,7 +16,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative py-28 md:py-36 bg-ink overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gold/10 blur-[130px] rounded-full" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[85vw] max-w-[600px] h-[300px] bg-gold/10 blur-[130px] rounded-full" />
       <div className="relative max-w-6xl mx-auto px-6 md:px-10">
         <Reveal className="text-center max-w-2xl mx-auto">
           <p className="eyebrow justify-center flex items-center gap-3">
@@ -31,7 +31,7 @@ export default function Contact() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid lg:grid-cols-[1fr_1.2fr] gap-12">
+        <div className="mt-16 grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-12">
           <Reveal className="space-y-5">
             <a
               href="mailto:shanakad429@gmail.com"

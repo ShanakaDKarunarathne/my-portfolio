@@ -65,7 +65,7 @@ export default function Testimonials() {
               className="object-cover"
             />
           </div>
-          <div className="glass rounded-2xl p-10 glow-border min-h-[260px] flex items-center justify-center">
+          <div className="glass rounded-2xl p-6 sm:p-10 glow-border min-h-[260px] flex items-center justify-center">
             <AnimatePresence mode="wait">
               <motion.div
                 key={index}

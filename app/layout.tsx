@@ -21,6 +21,11 @@ export const metadata: Metadata = {
       'Cinematic video editing, videography and creative visual storytelling — portfolio of Shanaka Karunarathna.',
     type: 'website',
   },
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 1,
+  },
 };
 
 export default function RootLayout({

@@ -38,7 +38,7 @@ export default function Portfolio() {
           ))}
         </Reveal>
 
-        <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
           <AnimatePresence mode="popLayout">
             {visible.map((p, i) => (
               <motion.div
